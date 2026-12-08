@@ -172,7 +172,7 @@ export default function TechnicalArchive({ projects = [] }) {
   const filteredProjects = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return projects.filter((p) => {
-      if (activeCategory === "ML & AI" && !p.category.toLowerCase().includes("ai")) {
+      if (activeCategory === "AI & SYSTEMS" && !p.category.toLowerCase().includes("ai")) {
         return false;
       }
       if (
@@ -293,7 +293,7 @@ export default function TechnicalArchive({ projects = [] }) {
           </div>
 
           <p className="mt-1.5 text-sm text-[var(--muted-foreground)]">
-            A complete engineering archive of my Machine Learning systems, fine-tuned LLM weights, data science pipelines, and full-stack web applications.
+            A complete software engineering archive of my full-stack web applications, backend APIs, payment platforms, and applied AI systems.
           </p>
 
           {/* Interactive Search & Category Filter Bar */}
@@ -304,13 +304,13 @@ export default function TechnicalArchive({ projects = [] }) {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Filter by project, PyTorch, FastAPI, Hugging Face…"
+                placeholder="Filter by project, React, FastAPI, Laravel, Python…"
                 className="h-8 w-full rounded-lg border border-[var(--border)] bg-zinc-50/70 pr-3 pl-8 font-mono text-xs text-[var(--foreground)] placeholder-[var(--muted-foreground)] outline-none transition-colors focus:border-zinc-900/50 dark:focus:border-white/40 dark:bg-zinc-900/70"
               />
             </div>
 
             <div className="flex flex-wrap items-center gap-1.5">
-              {["ALL", "ML & AI", "WEB & BACKEND"].map((cat) => (
+              {["ALL", "WEB & BACKEND", "AI & SYSTEMS"].map((cat) => (
                 <button
                   key={cat}
                   type="button"

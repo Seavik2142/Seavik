@@ -10,11 +10,11 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL("https://seavik-gamma.vercel.app"),
   title: {
-    default: "Mao Seavik — ML Engineer & Full-Stack Developer",
+    default: "Mao Seavik — Software Engineer",
     template: "%s — Mao Seavik",
   },
   description:
-    "Portfolio of Mao Seavik (Seavik) — Machine Learning Engineer & Full-Stack Developer specializing in Deep Learning, LLM Fine-Tuning (LoRA/PEFT), Data Science, and full-stack web applications.",
+    "Portfolio of Mao Seavik (Seavik) — Software Engineer building scalable full-stack web applications, backend APIs, relational data systems, and AI-powered products.",
   icons: {
     icon: [
       { url: "/favicon.svg?v=3", type: "image/svg+xml" },
@@ -26,9 +26,9 @@ export const metadata = {
     ],
   },
   openGraph: {
-    title: "Mao Seavik — ML Engineer & Full-Stack Developer",
+    title: "Mao Seavik — Software Engineer",
     description:
-      "Portfolio of Mao Seavik (Seavik) — Machine Learning Engineer & Full-Stack Developer specializing in Deep Learning, LLM Fine-Tuning, and production web systems.",
+      "Portfolio of Mao Seavik (Seavik) — Software Engineer building scalable full-stack web applications, backend APIs, and AI-powered systems.",
     url: "https://seavik-gamma.vercel.app",
     siteName: "Mao Seavik",
     images: [
@@ -36,16 +36,16 @@ export const metadata = {
         url: "/images/about/profile.png",
         width: 1200,
         height: 630,
-        alt: "Mao Seavik — ML Engineer & Full-Stack Developer",
+        alt: "Mao Seavik — Software Engineer",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mao Seavik — ML Engineer & Full-Stack Developer",
+    title: "Mao Seavik — Software Engineer",
     description:
-      "Portfolio of Mao Seavik (Seavik) — Machine Learning Engineer & Full-Stack Developer specializing in Deep Learning, LLM Fine-Tuning, and production web systems.",
+      "Portfolio of Mao Seavik (Seavik) — Software Engineer building scalable full-stack web applications, backend APIs, and AI-powered systems.",
     images: ["/images/about/profile.png"],
   },
 };

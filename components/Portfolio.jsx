@@ -59,120 +59,119 @@ import {
 } from "../lib/sound";
 
 /* ============================================================================
-   DATA DEFINITIONS (Preserving all user content + ML Engineer & Data Science Stack)
+   DATA DEFINITIONS (Software Engineer — Full-Stack, Backend & Applied AI)
    ============================================================================ */
 
 const TAGLINES = [
-  "Machine Learning Engineer & Full-Stack Developer.",
-  "Deep Learning, LLM Fine-Tuning (LoRA/PEFT) & Data Science.",
-  "PyTorch · TensorFlow · Hugging Face · LangChain · FastAPI.",
+  "Software Engineer building reliable, scalable systems.",
+  "Full-Stack Web, Backend APIs & Applied AI Systems.",
+  "Python · TypeScript · React · FastAPI · Laravel · PostgreSQL.",
   "B.Sc. Computer Science at Norton University — Phnom Penh.",
 ];
 
 const STACK_CATEGORIES = [
-  {
-    category: "Deep Learning & LLMs",
-    items: [
-      { title: "PyTorch", logo: "/images/logos/pytorch.svg", href: "https://pytorch.org" },
-      { title: "TensorFlow", logo: "/images/logos/tensorflow.svg", href: "https://www.tensorflow.org" },
-      { title: "Hugging Face", logo: "/images/logos/huggingface.svg", href: "https://huggingface.co/Maoseavik" },
-      { title: "LangChain", logo: "/images/logos/langchain.svg", href: "https://www.langchain.com" },
-      { title: "LoRA / PEFT", logo: "/images/logos/huggingface.svg", href: "https://github.com/huggingface/peft" },
-      { title: "GGUF Quantization", logo: "/images/logos/pytorch.svg", href: "https://huggingface.co/Maoseavik" },
-    ],
-  },
-  {
-    category: "Data Science & ML",
-    items: [
-      { title: "NumPy", logo: "/images/logos/numpy.svg", href: "https://numpy.org" },
-      { title: "Pandas", logo: "/images/logos/pandas.svg", href: "https://pandas.pydata.org" },
-      { title: "Scikit-learn", logo: "/images/logos/scikitlearn.svg", href: "https://scikit-learn.org" },
-      { title: "Matplotlib", logo: "/images/logos/matplotlib.svg", href: "https://matplotlib.org" },
-      { title: "Jupyter", logo: "/images/logos/jupyter.svg", href: "https://jupyter.org" },
-      { title: "Streamlit", logo: "/images/logos/streamlit.svg", href: "https://streamlit.io" },
-    ],
-  },
   {
     category: "Backend & APIs",
     items: [
       { title: "Python", logo: "/images/logos/python.png", href: "https://www.python.org" },
       { title: "FastAPI", logo: "/images/logos/fastapi.svg", href: "https://fastapi.tiangolo.com" },
       { title: "Flask", logo: "/images/logos/flask.png", href: "https://flask.palletsprojects.com" },
-      { title: "PostgreSQL", logo: "/images/logos/postgresql.svg", href: "https://www.postgresql.org" },
-      { title: "MySQL", logo: "/images/logos/mysql.svg", href: "https://www.mysql.com" },
       { title: "Laravel", logo: "/images/logos/laravel.svg", href: "https://laravel.com" },
       { title: "PHP", logo: "/images/logos/php.png", href: "https://www.php.net" },
+      { title: "LangChain", logo: "/images/logos/langchain.svg", href: "https://www.langchain.com" },
     ],
   },
   {
-    category: "Web, MLOps & Tools",
+    category: "Frontend & Web",
     items: [
       { title: "React", logo: "/images/logos/react.png", href: "https://react.dev" },
       { title: "JavaScript", logo: "/images/logos/js.png", href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
       { title: "Vue 3", logo: "/images/logos/vue.svg", href: "https://vuejs.org" },
+      { title: "Streamlit", logo: "/images/logos/streamlit.svg", href: "https://streamlit.io" },
+      { title: "Figma", logo: "/images/workspace/figma.png", href: "https://www.figma.com" },
+    ],
+  },
+  {
+    category: "Databases & DevOps",
+    items: [
+      { title: "PostgreSQL", logo: "/images/logos/postgresql.svg", href: "https://www.postgresql.org" },
+      { title: "MySQL", logo: "/images/logos/mysql.svg", href: "https://www.mysql.com" },
       { title: "Docker", logo: "/images/workspace/docker.svg", href: "https://www.docker.com" },
       { title: "VS Code", logo: "/images/workspace/visual-studio-code.svg", href: "https://code.visualstudio.com" },
-      { title: "Figma", logo: "/images/workspace/figma.png", href: "https://www.figma.com" },
+      { title: "Jupyter", logo: "/images/logos/jupyter.svg", href: "https://jupyter.org" },
+    ],
+  },
+  {
+    category: "Applied AI & Data",
+    items: [
+      { title: "PyTorch", logo: "/images/logos/pytorch.svg", href: "https://pytorch.org" },
+      { title: "TensorFlow", logo: "/images/logos/tensorflow.svg", href: "https://www.tensorflow.org" },
+      { title: "Hugging Face", logo: "/images/logos/huggingface.svg", href: "https://huggingface.co/Maoseavik" },
+      { title: "Scikit-learn", logo: "/images/logos/scikitlearn.svg", href: "https://scikit-learn.org" },
+      { title: "NumPy", logo: "/images/logos/numpy.svg", href: "https://numpy.org" },
+      { title: "Pandas", logo: "/images/logos/pandas.svg", href: "https://pandas.pydata.org" },
+      { title: "Matplotlib", logo: "/images/logos/matplotlib.svg", href: "https://matplotlib.org" },
+      { title: "LoRA / PEFT", logo: "/images/logos/huggingface.svg", href: "https://github.com/huggingface/peft" },
     ],
   },
 ];
 
 const WHAT_I_CAN_DO = [
   {
-    group: "ML Engineering & Deep Learning",
+    group: "Backend & API Architecture",
     description:
-      "Training, fine-tuning, and deploying deep learning and language models with PyTorch, TensorFlow, and Hugging Face, optimizing weights via LoRA/PEFT and GGUF quantization, and orchestrating agentic RAG pipelines with LangChain and FastAPI.",
+      "Designing high-performance async services, RESTful APIs, relational database schemas, authentication flows, and payment gateway integrations (Bakong KHQR) with Python, FastAPI, Flask, Laravel, and PostgreSQL.",
+    items: [
+      "Python 3.12+",
+      "FastAPI",
+      "Flask",
+      "Laravel",
+      "PHP",
+      "PostgreSQL",
+      "MySQL",
+      "Redis",
+      "RESTful APIs",
+      "Docker",
+      "Git & GitHub",
+      "Bakong KHQR",
+    ],
+  },
+  {
+    group: "Full-Stack Web Engineering",
+    description:
+      "Building responsive, production-ready web platforms, developer communities, real-time dashboards, and Telegram Mini Apps with clean component systems, modern JavaScript/TypeScript, React, and Vue 3.",
+    items: [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Next.js",
+      "Vue 3",
+      "Tailwind CSS",
+      "Node.js",
+      "Telegram Mini Apps",
+      "Streamlit",
+      "Figma",
+      "Responsive UI",
+      "Performance & SEO",
+    ],
+  },
+  {
+    group: "Applied AI & Data Systems",
+    description:
+      "Integrating intelligent automation, LLM fine-tuning (LoRA/PEFT, GGUF), agentic RAG workflows, and automated data pipelines directly into production software using PyTorch, Hugging Face, LangChain, and Pandas.",
     items: [
       "PyTorch",
       "TensorFlow",
       "Hugging Face",
       "LangChain",
       "Scikit-learn",
-      "FastAPI",
-      "LoRA / PEFT",
-      "GGUF Quantization",
-      "ZeroGPU Cloud Spaces",
-      "Multimodal Vision",
-      "AI Agents & RAG",
-      "Python 3.12+",
-    ],
-  },
-  {
-    group: "Data Science & ML Analytics",
-    description:
-      "Performing end-to-end data wrangling, feature engineering, exploratory data analysis, classical machine learning, scientific visualization, and interactive ML web apps using the full Python data science stack.",
-    items: [
       "NumPy",
       "Pandas",
       "Matplotlib",
-      "Scikit-learn",
-      "Jupyter",
-      "Streamlit",
-      "TensorFlow",
-      "PyTorch",
-      "Data Cleaning & ETL",
-      "Feature Engineering",
-      "Statistical Modeling",
-      "Data Visualization",
-    ],
-  },
-  {
-    group: "Backend APIs & Production Systems",
-    description:
-      "Developing high-performance async Python services, REST APIs, relational database architectures, containerized ML deployments, and full-stack web interfaces with payment gateways like Bakong KHQR.",
-    items: [
-      "FastAPI",
-      "Flask",
-      "Streamlit",
-      "React",
-      "TypeScript",
-      "PostgreSQL",
-      "MySQL",
-      "Redis",
-      "Docker",
-      "Git & GitHub",
-      "RESTful APIs",
-      "Bakong KHQR",
+      "LoRA / PEFT",
+      "GGUF Quantization",
+      "AI Agents & RAG",
+      "ZeroGPU Spaces",
     ],
   },
 ];
@@ -180,35 +179,35 @@ const WHAT_I_CAN_DO = [
 const EXPERIENCE = [
   {
     id: "hf-ml-engineering",
-    companyName: "Hugging Face Pro • Independent ML Systems & Open Source",
-    companyWebsite: "https://huggingface.co/Maoseavik",
+    companyName: "Independent Software & AI Systems • Open Source",
+    companyWebsite: "https://github.com/Seavik2142",
     location: "Phnom Penh, Cambodia",
     locationType: "Remote / Open Source",
     isCurrentEmployer: true,
     logo: "/images/logos/huggingface.svg",
-    title: "Specialized Machine Learning Engineering & LLM Model Fine-Tuning",
-    subtitle: "PyTorch, TensorFlow, LangChain, LoRA / PEFT & ZeroGPU Cloud Spaces",
-    employmentType: "ML Engineering & Research",
+    title: "Software Engineer — Full-Stack, Backend & Applied AI",
+    subtitle: "Python, FastAPI, React, PostgreSQL, LangChain & PyTorch",
+    employmentType: "Software Engineering",
     period: { start: "2024", end: null },
-    badge: "Specialized ML Engineering",
+    badge: "Software Engineering",
     isExpanded: true,
-    desc: "Advanced applied Machine Learning engineering and data science specialization focusing on deep learning, domain-specific LLM fine-tuning (LoRA/PEFT), GGUF quantization, data analytics (NumPy, Pandas, Scikit-learn, Matplotlib, Jupyter), and production ML deployment with FastAPI, LangChain, and Streamlit. Successfully trained and released open-source agricultural language models and GGUF edge builds on Hugging Face, deployed interactive cloud spaces on Hugging Face ZeroGPU (5.7 TFLOPS), and architected OmniChat CRM (ChhlatAI).",
+    desc: "Independent software engineering focused on designing and shipping full-stack web platforms, async backend APIs, and applied AI systems. Architected OmniChat CRM (ChhlatAI) combining FastAPI, React, LangChain, multimodal slip verification, and Bakong KHQR payment checkout; built developer and commerce platforms (KRAMAKH, Digital Keys PRO); and trained and released 4 open-source agricultural language models deployed on Hugging Face ZeroGPU (5.7 TFLOPS).",
     highlights: [
-      "Trained and published 4 domain-specific agricultural language models and GGUF quantized edge weights on Hugging Face (@Maoseavik).",
-      "Built end-to-end data cleaning, feature engineering, and evaluation pipelines with NumPy, Pandas, Scikit-learn, Matplotlib, and Jupyter.",
-      "Deployed interactive ML applications on Hugging Face ZeroGPU (5.7 TFLOPS) and Streamlit.",
-      "Architected OmniChat CRM (ChhlatAI) combining FastAPI, LangChain, multimodal slip verification, and Bakong KHQR checkout.",
+      "Architected OmniChat CRM (ChhlatAI) with FastAPI, React, PostgreSQL, LangChain, and automated Bakong KHQR payment verification.",
+      "Built full-stack web platforms and Telegram Mini Apps including KRAMAKH and Digital Keys PRO with clean API and database architectures.",
+      "Trained and published 4 open-source domain language models and GGUF edge builds on Hugging Face (@Maoseavik) backed by Python data pipelines.",
+      "Deployed production cloud inference apps on Hugging Face ZeroGPU (5.7 TFLOPS) and Streamlit.",
     ],
     tags: [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Docker",
+      "LangChain",
       "PyTorch & TensorFlow",
       "Hugging Face",
-      "LangChain",
-      "Scikit-learn",
-      "NumPy & Pandas",
-      "Matplotlib & Jupyter",
       "Streamlit",
-      "FastAPI",
-      "LoRA / PEFT & GGUF",
     ],
     certificates: [
       { name: "Hugging Face Profile & Model Hub (hf.co/Maoseavik)", link: "https://huggingface.co/Maoseavik" },
@@ -343,9 +342,9 @@ const EDUCATION = [
 ];
 
 const CURRENTLY = [
-  { icon: Cpu, label: "ML & Data Science", detail: "PyTorch, TensorFlow & LangChain" },
-  { icon: Bot, label: "Building", detail: "OmniChat AI CRM (ChhlatAI)" },
-  { icon: Rocket, label: "Deploying", detail: "Hugging Face ZeroGPU Spaces" },
+  { icon: Code2, label: "Core Stack", detail: "Python, TypeScript, FastAPI & React" },
+  { icon: Bot, label: "Building", detail: "OmniChat CRM (ChhlatAI)" },
+  { icon: Rocket, label: "Deploying", detail: "Full-Stack & Cloud AI Systems" },
 ];
 
 const SUPPORTED_COMPANIES = [
@@ -525,7 +524,7 @@ function VerifiedIcon({ className = "" }) {
     <span
       className={`group/verified relative inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center select-none ${className}`}
       style={{ width: 18, height: 18 }}
-      title="Verified Machine Learning Engineer"
+      title="Verified Software Engineer"
       aria-label="Verified"
     >
       <svg
@@ -2181,7 +2180,7 @@ export default function Portfolio({ initialContributions = null }) {
   // Filtered projects
   const filteredProjects = ALL_PROJECTS.filter((p) => {
     if (projectFilter === "ALL") return true;
-    if (projectFilter === "ML & AI") return p.category.toLowerCase().includes("ai");
+    if (projectFilter === "AI & SYSTEMS") return p.category.toLowerCase().includes("ai");
     if (projectFilter === "WEB & BACKEND")
       return !p.category.toLowerCase().includes("ai") && !p.category.toLowerCase().includes("digital");
     if (projectFilter === "DIGITAL") return p.category.toLowerCase().includes("digital");
@@ -2390,18 +2389,18 @@ export default function Portfolio({ initialContributions = null }) {
             <div className="grid gap-x-4 gap-y-2.5 p-3 sm:grid-cols-2 sm:p-4">
               <div className="flex min-w-0 items-center gap-2.5 font-mono text-xs sm:gap-3.5 sm:text-sm">
                 <IconTile>
-                  <Cpu />
+                  <Code2 />
                 </IconTile>
                 <p className="min-w-0 truncate">
-                  Machine Learning Engineer{" "}
+                  Software Engineer{" "}
                   <span className="text-[var(--muted-foreground)]">@</span>
                   <a
-                    href="https://huggingface.co/Maoseavik"
+                    href="https://github.com/Seavik2142"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="link-underline ml-1 font-medium"
                   >
-                    Hugging Face
+                    Open Source
                   </a>
                 </p>
               </div>
@@ -2589,19 +2588,18 @@ export default function Portfolio({ initialContributions = null }) {
 
             <div className="space-y-4 p-4 text-[15px] leading-relaxed">
               <p>
-                I’m a <strong className="font-medium">Machine Learning Engineer</strong> and Software Development student at{" "}
-                <strong className="font-medium">Norton University</strong> (SalaIT graduate) based in Phnom Penh, Cambodia. I specialize in building ML-powered expert systems, data science pipelines, and scalable backend services. As a developer and student team leader, I work across the full machine learning and data stack—including{" "}
+                I’m a <strong className="font-medium">Software Engineer</strong> and Computer Science student at{" "}
+                <strong className="font-medium">Norton University</strong> (SalaIT graduate) based in Phnom Penh, Cambodia. I specialize in building scalable full-stack web applications, high-performance backend APIs, and AI-powered software systems. As an engineer and student team leader, I work across the full software stack—including{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Python</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">TypeScript</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">React</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">FastAPI</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Laravel</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">PostgreSQL</code>,{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Docker</code>,{" "}
                 <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">PyTorch</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">TensorFlow</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Hugging Face</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">LangChain</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Scikit-learn</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">NumPy</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Pandas</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Matplotlib</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Jupyter</code>,{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Streamlit</code>, and{" "}
-                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">FastAPI</code>—to design intelligent diagnostic engines, conversational LLM agents, and production web platforms.
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">Hugging Face</code>, and{" "}
+                <code className="rounded border border-[var(--border)] bg-zinc-100/80 dark:bg-zinc-900/80 px-1.5 py-0.5 font-mono text-xs">LangChain</code>—to ship reliable production platforms, payment integrations, and intelligent tools.
               </p>
 
               {/* Currently Strip inside About */}
@@ -2724,7 +2722,7 @@ export default function Portfolio({ initialContributions = null }) {
             {/* Numbers / Engineering Telemetry (Mobile 2-col CAD KPI Grid + Desktop Dashed Leader) */}
             <div className="flex items-center justify-center py-3">
               <h3 className="text-center font-mono text-[11px] font-medium tracking-wider text-[var(--muted-foreground)] uppercase sm:text-xs">
-                Engineering &amp; ML Telemetry
+                Software Engineering Telemetry
               </h3>
             </div>
             <div className="screen-line-bottom h-px" />
@@ -2732,11 +2730,11 @@ export default function Portfolio({ initialContributions = null }) {
             {/* Mobile KPI Card Grid (< sm): clean, zero awkward text wrap */}
             <dl className="grid grid-cols-2 gap-px bg-[var(--line)] font-mono sm:hidden">
               {[
-                { label: "Production & ML systems shipped", value: "12+" },
-                { label: "Fine-tuned LLMs on Hugging Face", value: "4" },
-                { label: "ZeroGPU cloud inference compute", value: "5.7 TFLOPS" },
-                { label: "Core ML, Data & Backend tools", value: "24" },
-                { label: "Verified academic & industry certificates", value: "3 PDFs", span: true },
+                { label: "Production software & web systems shipped", value: "12+" },
+                { label: "Open-source models on Hugging Face", value: "4" },
+                { label: "Cloud GPU inference compute deployed", value: "5.7 TFLOPS" },
+                { label: "Core backend, web, DevOps & AI tools", value: "24" },
+                { label: "Verified engineering & academic certificates", value: "3 PDFs", span: true },
               ].map((stat) => (
                 <div
                   key={stat.label}
@@ -2763,11 +2761,11 @@ export default function Portfolio({ initialContributions = null }) {
             {/* Desktop Dashed-Leader Ledger (sm+) */}
             <dl className="hidden gap-3.5 p-4 font-mono text-sm sm:grid">
               {[
-                { label: "Production & ML systems shipped", value: "12+" },
-                { label: "Published fine-tuned LLM models on Hugging Face", value: "4" },
+                { label: "Production software & web systems shipped", value: "12+" },
+                { label: "Published open-source models on Hugging Face", value: "4" },
                 { label: "Hugging Face ZeroGPU cloud inference compute", value: "5.7 TFLOPS" },
-                { label: "Core ML, Data Science & Backend stack tools", value: "24" },
-                { label: "Verified academic & industry accreditations", value: "3 PDFs" },
+                { label: "Core backend, frontend, DevOps & AI stack tools", value: "24" },
+                { label: "Verified engineering & academic accreditations", value: "3 PDFs" },
               ].map((stat) => (
                 <div key={stat.label} className="flex items-baseline gap-2">
                   <dt className="flex flex-1 items-baseline gap-2 text-sm after:flex-1 after:translate-y-0.5 after:border-b after:border-dashed after:border-[var(--line)]">
@@ -2790,7 +2788,7 @@ export default function Portfolio({ initialContributions = null }) {
             <PanelHeader>
               <PanelTitle id="what-i-can-do">Stack</PanelTitle>
               <span className="font-mono text-xs text-[var(--muted-foreground)]">
-                ML Engineer &amp; Full Data
+                Full-Stack, Backend &amp; Applied AI
               </span>
             </PanelHeader>
 
@@ -2887,7 +2885,7 @@ export default function Portfolio({ initialContributions = null }) {
                 Experience
               </PanelTitle>
               <span className="font-mono text-xs text-[var(--muted-foreground)]">
-                ML &amp; Software Engineering
+                Software &amp; Systems Engineering
               </span>
             </PanelHeader>
 
@@ -3238,7 +3236,7 @@ export default function Portfolio({ initialContributions = null }) {
               </PanelTitle>
 
               <div className="flex flex-wrap items-center gap-1.5">
-                {["ALL", "ML & AI", "WEB & BACKEND", "DIGITAL"].map((tab) => (
+                {["ALL", "WEB & BACKEND", "AI & SYSTEMS", "DIGITAL"].map((tab) => (
                   <button
                     key={tab}
                     type="button"
@@ -3628,7 +3626,7 @@ export default function Portfolio({ initialContributions = null }) {
             <PanelHeader>
               <PanelTitle id="contact">Contact</PanelTitle>
               <span className="font-mono text-xs text-[var(--muted-foreground)]">
-                Open to ML &amp; Backend Opportunities
+                Open to Software Engineering Opportunities
               </span>
             </PanelHeader>
 
@@ -3636,19 +3634,19 @@ export default function Portfolio({ initialContributions = null }) {
               <p className="text-sm leading-relaxed text-[var(--muted-foreground)]">
                 I&apos;m open to opportunities where I can contribute to{" "}
                 <strong className="font-medium text-[var(--foreground)]">
-                  Machine Learning engineering
+                  software engineering
                 </strong>
                 ,{" "}
                 <strong className="font-medium text-[var(--foreground)]">
-                  data science &amp; analytics
+                  backend &amp; API architecture
                 </strong>
                 ,{" "}
                 <strong className="font-medium text-[var(--foreground)]">
-                  LLM fine-tuning
+                  full-stack web applications
                 </strong>
                 , and{" "}
                 <strong className="font-medium text-[var(--foreground)]">
-                  production backend systems
+                  applied AI systems
                 </strong>
                 .
               </p>
@@ -3794,7 +3792,7 @@ export default function Portfolio({ initialContributions = null }) {
                 maoseavik
               </span>
               <span className="font-mono text-xs text-[var(--muted-foreground)]">
-                Machine Learning Engineer &amp; Full-Stack Developer
+                Software Engineer
               </span>
             </div>
 
@@ -3819,7 +3817,7 @@ export default function Portfolio({ initialContributions = null }) {
                 <dt className="text-[10px] font-medium tracking-wider text-[var(--muted-foreground)] uppercase">
                   Primary Role
                 </dt>
-                <dd className="text-xs sm:text-sm">ML Engineer</dd>
+                <dd className="text-xs sm:text-sm">Software Engineer</dd>
               </div>
 
               <div className="flex flex-col gap-1 bg-[var(--background)] px-4 py-3">
@@ -3884,10 +3882,10 @@ export default function Portfolio({ initialContributions = null }) {
 
               <div className="col-span-2 flex flex-col gap-1 bg-[var(--background)] px-4 py-3">
                 <dt className="text-[10px] font-medium tracking-wider text-[var(--muted-foreground)] uppercase">
-                  ML &amp; Data Science Stack
+                  Core Engineering Stack
                 </dt>
                 <dd className="text-xs leading-relaxed text-zinc-900/90 dark:text-zinc-100/90">
-                  PyTorch · TensorFlow · Hugging Face · LangChain · Scikit-learn · NumPy · Pandas · Matplotlib · Jupyter · Streamlit · FastAPI
+                  Python · TypeScript · React · FastAPI · Laravel · PostgreSQL · MySQL · Docker · PyTorch · Hugging Face · LangChain
                 </dd>
               </div>
 

@@ -14,10 +14,10 @@ export default function WorkCTA() {
             // HAVE A PROJECT IN MIND?
           </div>
           <h2 className="text-xl font-medium tracking-tight text-[var(--foreground)] sm:text-2xl">
-            Let&apos;s build something intelligent &amp; useful.
+            Let&apos;s build reliable, scalable software together.
           </h2>
           <p className="text-xs sm:text-sm text-[var(--muted-foreground)]">
-            Available for Machine Learning engineering, data science pipelines, and full-stack software systems.
+            Available for software engineering, backend API architecture, full-stack web applications, and applied AI systems.
           </p>
         </div>
 
